@@ -80,13 +80,10 @@ http://localhost:8080/swagger-ui/index.html
 |**I**|RequestParam|applicationDate|NA|Fecha inicialde búsqueda|DateTimeFormat(pattern = "yyyy-MM-ddHH:mm:ss")|Y|
 |**I**|RequestParam|productId|NA|Id o identificador del producto a buscar|numeric|Y|
 |**I**|RequestParam|brandId|NA|id o identificador de la marca a buscar|numeric|Y|
-|**O**|Body|idPrice|NA|Identificador del producto encontrado|numeric|N|
+|**O**|Body|productId|NA|identificador único para cada producto|numeric|Y|
 |**O**|Body|brandId|NA|Identificador de marca encontrado|numeric|Y|
 |**O**|Body|startDate|NA|Fecha de inicio Indican la validez del precio y la tarifa|date|Y|
 |**O**|Body|endDate|NA|Fecha final Indican la validez del precio y la tarifa|date|Y|
-|**O**|Body|priceList|NA|identificador que corresponde a la tarifa específica que se aplica a un producto en un período determinado|STRING|Y|
-|**O**|Body|productId|NA|identificador único para cada producto|numeric|Y|
-|**O**|Body|priority|NA|valor numérico que se utiliza para desambiguar la aplicación de precios en caso de que dos tarifas coincidan en un rango de fechas|numeric|Y|
 |**O**|Body|pricePvp|NA|Indica el precio final de venta del producto en la moneda correspondiente|float|Y|
 |**O**|Body|curr|NA|Aquí se almacena el código ISO de la moneda en la que se establece el precio.|STRING|Y|
 
@@ -100,13 +97,10 @@ Response body
 
 ```json
 {
-	"idPrice": 1,
+	"productId": 35455,
 	"brandId": 1,
 	"startDate": "2020-06-14T00:00:00",
 	"endDate": "2020-12-31T23:59:59",
-	"priceList": "1",
-	"productId": 35455,
-	"priority": 0,
 	"pricePvp": 35.5,
 	"curr": "EUR"
 }
