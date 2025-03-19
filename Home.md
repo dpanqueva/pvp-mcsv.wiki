@@ -115,6 +115,7 @@ Response body
   para tener las tareas identificadas.
 - Se inicia con la creación del repositorio y de las ramas
 - Se gestiona el workflow para ci/cd en GitHub
+![Diagrama](https://github.com/dpanqueva/pvp-mcsv/blob/master/docu/diagramas/DiagramaSecuenciaGitHubActions.png)
 - Se procede a crear feat para la subida y PR de feat -> develop y de develop -> master.
 - Se crean test unitarios. 
 
